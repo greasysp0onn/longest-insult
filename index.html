@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE ROAST | ARCHIVE-63DD</title>
+    <style>
+        :root {
+            --neon-red: #ff003c;
+            --bg-dark: #050505;
+            --low-poly-gray: #1a1a1a;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--neon-red);
+            font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        #gl-canvas-emulator {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(180deg, #000 0%, #111 100%);
+            z-index: -1;
+            opacity: 0.3;
+        }
+
+        .container {
+            max-width: 800px;
+            padding: 40px 20px;
+            text-transform: uppercase;
+            line-height: 1.6;
+        }
+
+        h1 {
+            font-size: 3rem;
+            border-bottom: 3px solid var(--neon-red);
+            padding-bottom: 10px;
+            text-shadow: 2px 2px #000;
+        }
+
+        .roast-section {
+            background: var(--low-poly-gray);
+            border: 1px solid var(--neon-red);
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 5px 5px 0px #000;
+        }
+
+        .highlight {
+            color: #fff;
+            background: var(--neon-red);
+            padding: 0 5px;
+        }
+
+        #adjective-cloud {
+            font-size: 0.8rem;
+            color: #888;
+            text-align: justify;
+        }
+
+        .footer {
+            font-size: 0.7rem;
+            margin-top: 50px;
+            opacity: 0.5;
+        }
+
+        @keyframes blink { 50% { opacity: 0; } }
+        .cursor { animation: blink 1s infinite; }
+    </style>
+</head>
+<body>
+
+<div id="gl-canvas-emulator"></div>
+
+<div class="container">
+    <header>
+        <h1>SYSTEM_ROAST.LOG</h1>
+        <p>STATUS: <span class="highlight">CRITICAL INSULT DETECTED</span></p>
+    </header>
+
+    <div class="roast-section">
+        <p>> I'll bet you couldn't pour piss out of a boot with instructions on the heel. [cite: 2]</p>
+        <p>> You are a <span class="highlight">canker</span>. A sore that won't go away. A zit on the butt of society. [cite: 3]</p>
+        <p>> You are a bloody nardless newbie twit protohominid chromosomally aberrant caricature of a coprophagic cloacal parasitic pond scum. [cite: 7]</p>
+    </div>
+
+    <div class="roast-section" style="border-style: dashed;">
+        <h3>INTELLECTUAL_FAIL.EXE</h3>
+        <p>I cannot believe how incredibly stupid you are. I mean <span class="highlight">rock-hard stupid</span>. Dehydrated-rock-hard stupid. [cite: 30]</p>
+        <p>Stupid so stupid that it goes way beyond the stupid we know into a whole different dimension of stupid. [cite: 31]</p>
+        <p>You are trans-stupid stupid. Meta-stupid. <span class="highlight">Singularity stupid</span>. [cite: 32, 33]</p>
+    </div>
+
+    <h3>SYSTEM ERROR: ADJECTIVE OVERFLOW</h3>
+    <div class="roast-section" id="adjective-cloud">
+        P.S.: You are hypocritical, greedy, violent, malevolent, vengeful, cowardly, deadly, mendacious, meretricious, loathsome, despicable, belligerent, opportunistic, barratrous, contemptible, criminal, fascistic, bigoted, racist, sexist, avaricious, tasteless, idiotic, brain-damaged, imbecilic, insane, arrogant, deceitful, demented, lame, self-righteous, byzantine, conspiratorial, satanic, fraudulent, libelous, bilious, splenetic, spastic, ignorant, clueless, illegitimate, harmful, destructive, dumb, evasive, double-talking, devious, revisionist, narrow, manipulative, paternalistic, fundamentalist, dogmatic, idolatrous, unethical, cultic, diseased, suppressive, controlling, restrictive, malignant, deceptive, dim, crazy, weird, dystopic, stifling, uncaring, plantigrade, grim, unsympathetic, jargon-spouting, censorious, secretive, aggressive, mind-numbing, arassive, poisonous, flagrant, self-destructive, abusive, socially-retarded, puerile, clueless, and generally <span class="highlight">Not Good</span>. 
+    </div>
+
+    <div class="footer">
+        NOTABILITY_SESSION_ID: 63DD21D0-F2E0-4D57-B187-CA8377935D14  <br>
+        VERSION: 11.8.8 [cite: 178] | NO CAP.
+    </div>
+</div>
+
+<script>
+    console.log("Roast Archive Loaded.");
+    // This is a static page, but you could easily add Three.js 
+    // here to make the background a low-poly spinning lemon[cite: 10].
+</script>
+
+</body>
+</html>
